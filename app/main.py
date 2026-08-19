@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.routers import ask
+from app.routers import ask, ingest
 
 app = FastAPI(title="askbayo-python")
 
@@ -13,6 +13,7 @@ app.add_middleware(
 )
 
 app.include_router(ask.router, prefix="/api")
+app.include_router(ingest.router, prefix="/api")
 
 @app.get("/health")
 def health_check():
