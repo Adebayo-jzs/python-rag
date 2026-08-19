@@ -1,0 +1,11 @@
+fastapi
+sqlalchemy
+alembic
+asyncpg
+pgvector
+google-genai
+openai
+slowapi
+pydantic-settings
+uvicorn
+langchain-text-splitters
